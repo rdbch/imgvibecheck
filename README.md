@@ -18,7 +18,7 @@
 
 **This library is fast!** It runs on GPUs, with JIT-compiled kernels. 
 
-It currently supports four metrics: `entropy`, `edge_density`, `delentropy` and `laplacian`. If other metrics is or interest, feel free to submit a pull request.
+It currently supports four metrics: `entropy`, `edge_density`, `delentropy` and `laplacian`. If other metrics are of interest, feel free to submit a pull request.
 
 ## Install
 
