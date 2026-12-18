@@ -8,17 +8,17 @@
 [![JAX](https://img.shields.io/badge/backend-JAX-A8B9CC)](https://github.com/jax-ml/jax)
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/rdbch/imgvibecheck/blob/main/LICENSE)
 
-**Fast, framework-native image complexity metrics for NumPy, PyTorch and JAX.**
+**Fast image complexity using NumPy, PyTorch or JAX**
 
 <img src="https://github.com/rdbch/imgvibecheck/raw/main/docs/assets/delentropy_paris.png" alt="A photo of Paris and its local delentropy map" width="100%">
 
 </div>
 
-`imgvibecheck` measures how visually complex an image is: one score per image, or a complexity map. Use it to profile and curate datasets from the command line, or to score images inside a training loop.
+`imgvibecheck` measures how visually complex an image is: one score per image, or a complexity map.
 
-**This library is very fast!** It runs on GPUs, with JIT-compiled kernels. 
+**This library is fast!** It runs on GPUs, with JIT-compiled kernels. 
 
-It currently supports four metrics: `entropy`, `edge_density`, `delentropy` and `laplacian`.
+It currently supports four metrics: `entropy`, `edge_density`, `delentropy` and `laplacian`. If other metrics is or interest, feel free to submit a pull request.
 
 ## Install
 
